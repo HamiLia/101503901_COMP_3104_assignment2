@@ -1,0 +1,1 @@
+Soojeong Lim\n101503901 ID\nGit repository created from AWS EC2 instance
